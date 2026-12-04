@@ -1,10 +1,10 @@
 <p align="center">
-  <img src=".claude-plugin/logo.png" alt="enCoders logo" width="160">
+  <img src=".claude-plugin/icon.png" alt="enCoders logo" width="160">
 </p>
 
 # enCoders
 
-[![version](https://img.shields.io/badge/enCoders-1.0.0-blue)](.claude-plugin/plugin.json)
+[![version](https://img.shields.io/badge/enCoders-1.0.1-blue)](.claude-plugin/plugin.json)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![requires](https://img.shields.io/badge/requires-Claude_Code-8A2BE2)](https://code.claude.com)
 

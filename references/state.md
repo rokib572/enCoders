@@ -321,7 +321,7 @@ apply only when `.enc-workflow.yml` loads: layer names come from
 | layer `gates` present but not an object | `cursor.layers.<name>.gates: must be an object` |
 | gate agent not in the workflow file (*roster*) | `cursor.layers.<name>.gates.<agent>: no agent named '<agent>' in config` |
 | gate verdict not pending/pass/fail | `cursor.layers.<name>.gates.<agent>: <value> is not one of ['pending', 'pass', 'fail']` |
-| `current_layer` set and not a key of `cursor.layers` | `cursor.current_layer: '<value>' is not in cursor.layers` |
+| `current_layer` present but not a key of `cursor.layers` | `cursor.current_layer: '<value>' is not in cursor.layers` |
 | `phase_gates` present but not an object | `cursor.phase_gates: must be an object` |
 | phase-gate agent not in the workflow file (*roster*) | `cursor.phase_gates.<agent>: no agent named '<agent>' in config` |
 | phase-gate verdict not pending/pass/fail | `cursor.phase_gates.<agent>: <value> is not one of ['pending', 'pass', 'fail']` |
